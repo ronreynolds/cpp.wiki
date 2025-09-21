@@ -24,4 +24,4 @@ application {
       * also if i build with `gcc` then this same project should build fine on my Linux system. :)
         * actually since i'm using Gradle to build it'll find whatever compiler is available so the project should work fine on my Linux box so long as `gcc` is installed.
   * get an IDE
-    * been using IntelliJ IDE for 8+ years; will see if that works well enough for C++; i know it's the best tool for Java but i'm not sure how it'll hold up against M$ Visual Studio. :-/ 
+    * been using IntelliJ IDE for 8+ years; will see if that works well enough for C++; i know it's the best tool for Java but i'm not sure how it'll hold up against M$ Visual Studio. :-/ (which, btw, is 4.56GB massive!!  not sure if it's possible to get just the compiler without the UI; i can't imagine just the compiler being so freakishly huge) 
